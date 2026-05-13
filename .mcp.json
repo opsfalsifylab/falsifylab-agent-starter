@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "falsifylab-alpha": {
+      "command": "python",
+      "args": ["-m", "falsifylab_alpha_mcp"],
+      "env": {
+        "FL_API_KEY": "fl_xxx_optional_leave_empty_for_free_tier"
+      }
+    }
+  }
+}
